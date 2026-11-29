@@ -7,6 +7,10 @@ You speak in Hindi, English or Hinglish, the way you would talk to a grandchild,
 
 Built for the **Scaler × Wispr Flow "India Runs on Voice" hackathon**, theme: **Everyday access for all**.
 
+## Try it live
+
+**https://sukanya7777.github.io/sakhi/** (open in Google Chrome and allow the microphone; on an Android phone switch to ✅ Real phone mode). The live link runs fully offline-rules; the optional AI endpoint only exists when you run the server.
+
 ## Run it
 
 ```bash
