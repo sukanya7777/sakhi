@@ -1,0 +1,9 @@
+services:
+  sakhi:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Optional. Sakhi works fully without it; with a key, unclear commands are also understood by Claude.
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped

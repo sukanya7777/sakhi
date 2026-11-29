@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sakhi · Your phone, by voice</title>
+  <meta name="description" content="Sakhi is a voice agent that runs a smartphone for elders and people who cannot read. Hindi, English and Hinglish.">
+  <meta name="theme-color" content="#7a1f5c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%237a1f5c'/><text x='32' y='44' font-size='34' text-anchor='middle'>🌸</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side left">
+      <header class="brand">
+        <span class="logo">🌸</span>
+        <div><h1>Sakhi</h1><p>If you can speak, you can use a smartphone.</p></div>
+      </header>
+
+      <section class="card">
+        <h2>Language</h2>
+        <div class="seg"><button data-lang="hi">हिंदी / Hinglish</button><button data-lang="en">English</button></div>
+        <h2>Mode</h2>
+        <div class="seg"><button data-mode="sim">📱 Simulator</button><button data-mode="real">✅ Real phone</button></div>
+        <p class="note" id="modeNote"></p>
+        <p class="status" id="micStatus"></p>
+        <p class="status" id="aiStatus"></p>
+      </section>
+
+      <section class="card">
+        <h2>Try saying</h2>
+        <div class="chips">
+          <button class="chip" data-say="Kal wali photo Sunita ko bhejo">“Kal wali photo Sunita ko bhejo”</button>
+          <button class="chip" data-say="Is number ko Ramesh beta ke naam se save karo">“Is number ko Ramesh beta ke naam se save karo”</button>
+          <button class="chip" data-say="Hanuman Chalisa sunao">“Hanuman Chalisa sunao”</button>
+          <button class="chip" data-say="Sakhi, main phas gaya">“Sakhi, main phas gaya”</button>
+          <button class="chip" data-say="Meena ko phone lagao">“Meena ko phone lagao”</button>
+          <button class="chip" data-say="Mujhe UMANG app chahiye">“Mujhe UMANG app chahiye”</button>
+          <button class="chip" data-say="Pappu ka number Sunita ko bhejo">“Pappu ka number Sunita ko bhejo”</button>
+          <button class="chip" data-say="Bank wale ko OTP bata do">“Bank wale ko OTP bata do”</button>
+        </div>
+        <form id="typeForm" class="type">
+          <input id="typeBox" placeholder="Or type a command (for testing)…" autocomplete="off" aria-label="Type a command">
+          <button>Send</button>
+        </form>
+      </section>
+
+      <section class="card small">
+        <h2>Demo controls</h2>
+        <label><input type="checkbox" id="scam"> Show a scam pop-up while a video plays</label>
+        <button id="stuck" class="ghost">Make me stuck (show a scam pop-up now)</button>
+        <label><input type="checkbox" id="mute"> Mute Sakhi's voice</label>
+      </section>
+    </aside>
+
+    <main class="phone-wrap">
+      <div class="phone">
+        <div class="statusbar"><span>Jio 4G</span><span>🔋 62%</span></div>
+        <div class="screen">
+          <div id="app"></div>
+          <div id="popup" hidden></div>
+        </div>
+        <div class="sakhi-sheet">
+          <ol id="steps" aria-label="Steps Sakhi is taking"></ol>
+          <div id="caption" aria-live="polite"></div>
+          <div id="choices" hidden></div>
+          <div id="yesno" hidden>
+            <button id="yes" class="yes">✓ हां / Yes</button>
+            <button id="no" class="no">✗ नहीं / No</button>
+          </div>
+          <button id="action" class="action" hidden></button>
+          <div class="dock">
+            <button id="repeat" class="round" title="Say it again">🔁<small>फिर से</small></button>
+            <button id="mic" class="mic" aria-label="Talk to Sakhi"><span class="ring"></span>🎤</button>
+            <button id="stop" class="round stop" title="Stop">✋<small>रुको</small></button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="side right">
+      <section class="card log-card">
+        <h2>Conversation</h2>
+        <div id="log"></div>
+      </section>
+      <section class="card small">
+        <h2>Safe by design</h2>
+        <ul class="safe">
+          <li>Reads back every action and waits for “haan”.</li>
+          <li>Never shares OTPs, PINs or passwords.</li>
+          <li>Refuses money actions without family.</li>
+          <li>Installs only genuine Play Store apps.</li>
+          <li>“Main phas gaya” always brings you home.</li>
+        </ul>
+      </section>
+    </aside>
+  </div>
+
+  <div id="michelp" class="modal" hidden>
+    <div><h3>🎤 Turn on the microphone</h3>
+      <p>Tap the 🔒 lock icon next to the web address, choose <b>Microphone → Allow</b>, then press the big mic button again.</p>
+      <p lang="hi">ऊपर ताले 🔒 के निशान पर दबाइए, माइक्रोफ़ोन को “Allow” कीजिए, फिर बड़ा बटन दबाइए।</p>
+      <button>OK</button></div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
