@@ -9,7 +9,7 @@ Built for the **Scaler × Wispr Flow "India Runs on Voice" hackathon**, theme: *
 
 ## Try it live
 
-**https://sukanya7777.github.io/sakhi/** (open in Google Chrome and allow the microphone; on an Android phone switch to ✅ Real phone mode). The live link runs fully offline-rules; the optional AI endpoint only exists when you run the server.
+**https://sukanya7777.github.io/sakhi/** (open in Google Chrome and allow the microphone; on an Android phone switch to ✅ Real phone mode). The live link uses the offline command rules. The optional AI only runs when you start the server yourself with a key.
 
 ## Run it
 
