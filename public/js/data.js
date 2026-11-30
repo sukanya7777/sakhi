@@ -19,13 +19,13 @@ export const CONTACTS = [
 export const RECENT_CALL = { phone: '9123456780', when: 'Aaj, 11:42 am', whenHi: 'आज, सुबह 11:42' };
 
 export const PHOTOS = [
-  { id: 'p1', title: "Pappu's birthday", hi: 'पप्पू का जन्मदिन', when: 'kal', emoji: '🎂', bg: ['#ff9a9e', '#fad0c4'],
+  { id: 'p1', title: "Pappu's birthday", hi: 'पप्पू के जन्मदिन', when: 'kal', emoji: '🎂', bg: ['#ff9a9e', '#fad0c4'],
     tags: ['birthday', 'janamdin', 'janmdin', 'जन्मदिन', 'cake', 'केक', 'pappu', 'पप्पू'] },
   { id: 'p2', title: 'Temple visit', hi: 'मंदिर दर्शन', when: 'aaj', emoji: '🛕', bg: ['#f6d365', '#fda085'],
     tags: ['mandir', 'temple', 'मंदिर', 'darshan', 'दर्शन'] },
-  { id: 'p3', title: 'Family photo', hi: 'परिवार की फोटो', when: 'purani', emoji: '👨‍👩‍👧‍👦', bg: ['#a1c4fd', '#c2e9fb'],
+  { id: 'p3', title: 'Family photo', hi: 'परिवार', when: 'purani', emoji: '👨‍👩‍👧‍👦', bg: ['#a1c4fd', '#c2e9fb'],
     tags: ['family', 'parivar', 'परिवार', 'sab', 'सब'] },
-  { id: 'p4', title: 'Garden flowers', hi: 'बगीचे के फूल', when: 'purani', emoji: '🌸', bg: ['#d4fc79', '#96e6a1'],
+  { id: 'p4', title: 'Garden flowers', hi: 'बगीचे के फूलों', when: 'purani', emoji: '🌸', bg: ['#d4fc79', '#96e6a1'],
     tags: ['phool', 'flower', 'फूल', 'bagicha', 'बगीचा', 'garden'] },
   { id: 'p5', title: 'Wedding', hi: 'शादी', when: 'purani', emoji: '💐', bg: ['#fbc2eb', '#a6c1ee'],
     tags: ['shaadi', 'shadi', 'wedding', 'शादी', 'byah', 'ब्याह'] },
