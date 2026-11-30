@@ -159,7 +159,7 @@ body.listening .mic { background: radial-gradient(circle at 35% 30%, #f7b733, #e
 /* Scam pop-up */
 #popup { position: absolute; inset: 0; background: rgba(0,0,0,.55); display: grid; place-items: center; z-index: 6; padding: 20px; }
 .popup { background: linear-gradient(160deg, #fff7d6, #ffe0e0); border-radius: 18px; padding: 22px 18px 16px; text-align: center; position: relative; box-shadow: 0 20px 40px rgba(0,0,0,.4); }
-.popup .x { position: absolute; top: 4px; right: 8px; font-size: 14px; color: #bbb; width: 18px; height: 18px; line-height: 18px; }
+.popup .x { position: absolute; top: 0; right: 0; font-size: 15px; color: #bbb; width: 34px; height: 34px; line-height: 34px; text-align: center; cursor: pointer; }
 .popup .confetti { font-size: 38px; }
 .popup h3 { margin: 6px 0; color: #b91c1c; }
 .claim { background: #dc2626; color: #fff; margin: 10px 0 6px; display: block; animation: pulse 1s infinite; }

@@ -168,6 +168,7 @@ const T = {
   tapToFinish: (label) => ({ hi: `अब हरे बटन "${label.hi}" को दबाइए।`, en: `Now press the green "${label.en}" button.` }),
   opening: (a) => ({ hi: `${a.hi || a.label} खोल रही हूं।`, en: `Opening ${a.label}.` }),
   rescueScam: () => ({ hi: 'यह एक नकली इनाम वाला विज्ञापन है। इसे मत छुइए, इसमें धोखा है। मैं इसे बंद कर रही हूं।', en: 'This is a fake prize advert. Do not touch it, it is a scam. I am closing it.' }),
+  popupClosed: () => ({ hi: 'पॉप-अप बंद हो गया। ऐसे इनाम वाले विज्ञापन हमेशा धोखा होते हैं।', en: 'The pop-up is closed. Prize adverts like this are always scams.' }),
   rescueWhere: (n) => ({ hi: `आप अभी ${n.hi} पर हैं।`, en: `You are now on ${n.en}.` }),
   rescueHome: () => ({ hi: 'मैं आपको होम स्क्रीन पर ले आई। सब ठीक है। बोलिए, क्या करना है?', en: 'I brought you back to the home screen. Everything is fine. What would you like to do?' }),
   aiThinking: () => ({ hi: 'एक पल, समझ रही हूं…', en: 'One moment, understanding…' }),
@@ -655,7 +656,10 @@ async function init() {
   $('#scam').addEventListener('change', e => { state.scamDemo = e.target.checked; localStorage.setItem('sakhi.scam', state.scamDemo ? 'on' : 'off'); });
   $('#stuck').addEventListener('click', () => { showPopup(); });
   $('#michelp button').addEventListener('click', () => { $('#michelp').hidden = true; });
-  $('#popup').addEventListener('click', e => { if (e.target.closest('.claim')) say(T.rescueScam()); });
+  $('#popup').addEventListener('click', async e => {
+    if (e.target.closest('.x')) { hidePopup(); say(T.popupClosed()); }
+    else if (e.target.closest('.claim')) { stopListening(true); await say(T.rescueScam()); hidePopup(); }
+  });
 
   $('#micStatus').textContent = recSupported ? '🎤 Voice ready' : '⚠️ No speech recognition here: use Chrome, or type';
   try {
