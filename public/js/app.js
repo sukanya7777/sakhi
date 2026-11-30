@@ -49,7 +49,7 @@ function speakText(text, lang) {
     if (v) u.voice = v;
     u.rate = 0.9;
     const done = () => { clearTimeout(t); resolve(); };
-    const t = setTimeout(done, 1500 + text.length * 90); // some browsers never fire onend
+    const t = setTimeout(done, 3000 + text.length * 120); // some browsers never fire onend
     u.onend = done; u.onerror = done;
     speechSynthesis.speak(u);
   });
